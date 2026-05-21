@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+pillow
+tqdm
+timm
+transformers
+gdown
+ruamel.yaml

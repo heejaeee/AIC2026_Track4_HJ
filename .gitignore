@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+conda-env/
+
+# Large data / checkpoints / outputs
+data/
+output/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.json.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Logs
+*.log
+wandb/
+runs/
+
+# OS
+.DS_Store
